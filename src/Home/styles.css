@@ -3,9 +3,8 @@
 #fs-header {
   width: 100%;
   height: 450px;
-  background-color: #8CDEDB;
+  background-color: #d7f1f2;
   color: #151515;
-  font-family: "Climate Crisis";
   font-size: 60px;
   text-align: right;
 }
@@ -17,8 +16,8 @@
 #fs-header-about {
   width: 100%;
   height: 400px;
-  background-color: #8CDEDB;
-  color: #151515;
+  background-color: #d7f1f2;
+  color: #3b5d71;
   font-family: "Climate Crisis";
   font-size: 60px;
   text-align: right;

@@ -5,12 +5,14 @@ export default function Home() {
 
   return (
     <div id="fs-home">
-      < FsNav />
-      <div id="vital-announcement">
+      {/* for application etc. announements */}
+      {/* <div id="vital-announcement">
         <h3 >
           Applications for mentors and mentees still open until October 18th!
         </h3>
-      </div>
+      </div> */}
+      < FsNav />
+      
       {/* <div id="fs-header">
         <h1 id="fs-home-title">
           STEM MENTORS
@@ -53,10 +55,7 @@ export default function Home() {
             With love, the footsteps team
           </p>
         </div>
-        <div>
-          <button type="submit" className="btn btn-primary">
-            Sign up! </button>
-        </div>
+        
 
       </div>
 

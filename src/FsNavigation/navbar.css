@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Indie+Flower&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 .nav-icon {
-  width: 60px;
-  transition: filter 0.2s ease; /* Smooth transition for hover effect */
+  width: 50px;
+  transition: filter 0.2s ease; 
 }
 
 .nav-icon:hover {
-  filter: grayscale(100%); /* Makes the image completely black and white */
+  filter: brightness(60%); /* Makes the image completely black and white */
 }
 
 .navbar {
@@ -14,33 +14,61 @@
   height: 78px;
   display: flex;
   align-items: center;
-  justify-content: space-between; /* Space out navbar brand and links */
-  padding: 0 20px; /* Add padding to the left and right */
-  background: #EAF1EA;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: #f3fcf9;
   color: #212522;
   box-sizing: border-box;
 }
 
 .navbar-brand {
-  font-family: "Chivo Mono";
-  font-size: 24px;
-  font-weight: bold;
+  display: flex;
+  align-items: center;
 }
 
 .navbar-links {
   display: flex;
-  gap: 43px; /* Add space between the links */
+  gap: 50px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
+/* Right button */
+.navbar-cta {
+  display: flex;
+  align-items: center;
+}
+
+/* Nav links */
 .nav-link {
-  color: #151515; /* Black text */
+  color: #151515;
   font-family: "Chivo Mono";
   font-size: 20px;
   font-weight: 400;
-  text-decoration: none; /* Remove underline */
-  transition: color 0.2s ease; /* Smooth color transition */
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
 
+
 .nav-link:hover {
-  color: #8CDEDB; /* Bright blue on hover */
+  color: #8CDEDB;
+}
+
+.signup-btn {
+  padding: 10px 22px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  background-color: #195d74;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.signup-btn:hover {
+  background-color: #212522;
+  color: white;
+  transform: translateY(-2px);
 }
