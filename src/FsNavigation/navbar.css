@@ -6,12 +6,14 @@
   background-color: rgba(240, 253, 250, 0.95);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(8, 145, 178, 0.1);
+  z-index: 100;
+}
+
+.navbar-inner {
   height: 65px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 1.5rem;
-  z-index: 100;
 }
 
 .navbar-brand {

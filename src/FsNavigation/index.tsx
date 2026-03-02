@@ -5,6 +5,7 @@ import './navbar.css';
 const FsNav = () => {
   return (
     <nav className="navbar">
+      <div className="navbar-inner page-container">
       <div className="navbar-brand">
         <Link to="/" className='navbar-brand-link'>
           <img
@@ -21,10 +22,10 @@ const FsNav = () => {
           HOME
         </Link>
         <Link to="/about" className="nav-link">
-          ABOUT
+          ABOUT US
         </Link>
         <Link to="/members" className="nav-link">
-          MEMBERS
+          MENTORSHIP
         </Link>
         <Link to="/events" className="nav-link">
           EVENTS
@@ -33,6 +34,7 @@ const FsNav = () => {
 
       <div className="navbar-cta">
         <button className="signup-btn">Sign Up</button>
+      </div>
       </div>
     </nav>
   );
