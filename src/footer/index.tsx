@@ -36,7 +36,7 @@ export default function Footer() {
           </div>
           <div className="footer-mailing">
             <h3>Join Our Mailing List!</h3>
-            <p>Sign up to get updates on events, applications, and more!</p>
+            <p>Sign up to get updates on events, applications, and more</p>
             <div className="footer-form">
               <input
                 className="footer-input"

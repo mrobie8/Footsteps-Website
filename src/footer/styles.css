@@ -4,6 +4,7 @@
     background-color: var(--dark-teal);
     color: white;
     box-sizing: border-box;
+    bottom: 0;
 }
 
 .footer-inner {

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import './navbar.css';
+import './style.css';
 
 const FsNav = () => {
   return (
@@ -33,7 +33,7 @@ const FsNav = () => {
       </div>
 
       <div className="navbar-cta">
-        <button className="signup-btn">Sign Up</button>
+        <button className="joinus-btn">Join Us</button>
       </div>
       </div>
     </nav>
