@@ -1,30 +1,99 @@
 @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Climate+Crisis&family=Indie+Flower&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
-.home-header-img {
+
+.home-header-wrap {
+  position: relative;
   width: 100%;
+  display: flex;
+} 
+
+.home-header-img {
+  width: 75%;
   display: block;
+  align-self: flex-start;  
+  margin-top: 20px;  
+  margin-left: 5%; 
+}
+
+.home-header-footsteps-img {
+  position: absolute;
+  width: 50%;
+  display: block;
+  align-self: flex-start;
+  left: 5%;
+  bottom: 3%;
+  fill: var(--dark-teal);
 }
 
 .home-bg {
+  position: relative;
   width: 100%;
   box-sizing: border-box;
   padding: 0;
-  background-color: rgb(216, 242, 242);
+  background-color: var(--background-teal);
   margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
+.home-title-block {
+  position: absolute;
+  top: 8%;
+  right: 5%;
+  z-index: 2;
+  text-align: right;
+}
+
+.home-brand {
+  font-family: var(--font-nav);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--dark-teal);
+  margin: 0 0 0.75rem 0;
+}
+
+.home-title {
+  font-family: var(--font-nav);
+  font-size: clamp(3.5rem, 8vw, 7.5rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--dark-teal);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .home-title-block {
+    top: 1.25rem;
+    right: 1.25rem;
+  }
+}
+
+.home-hero {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.25rem 1.5rem 0;
+  box-sizing: border-box;
+}
+
 .parent-org {
   background: var(--dark-teal);
-  font-family: var(--font-body);
+  font-family: var(--font-nav);
   width: 100%;
   color: white;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 500;
   opacity: 0.9;
-  margin: 5rem 0;
+  margin: 1rem 0 5rem 0;
 }
 
 .parent-org-inner {
@@ -39,9 +108,9 @@
 }
 
 .insp-link {
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 800;
+  font-family: var(--font-nav);
+  font-size: 1.7rem;
+  font-weight: 700;
   color: var(--green);
   text-decoration: underline;
   text-decoration-color: rgba(16, 185, 129, 0.5);
@@ -71,7 +140,7 @@
   width: 100%;
   background-color: var(--green); 
   border-radius: 2.5rem;
-  padding: 4rem 5rem;
+  padding: 3rem 4rem;
   margin: 0 auto; 
   box-shadow: 0 25px 50px rgba(16, 185, 129, 0.2);
   position: relative;
@@ -90,14 +159,14 @@
 .fs-description-content {
   position: relative;
   z-index: 1;
-  max-width: 48rem;
+  max-width: 55rem;
 }
 
 
 .fs-mission-title {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 4rem);
-  font-weight: 900;
+  font-family: var(--font-nav);
+  font-size: clamp(3rem, 4vw, 4rem);
+  font-weight: 600;
   color: var(--dark-teal);
   margin-bottom: 0 0 2rem 0;
 }
@@ -109,20 +178,24 @@
 }
 
 .fs-mission-description {
-  font-family: var(--font-mono);
-  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-family: var(--font-nav);
+  font-size: clamp(1.5rem, 2vw, 1.25rem);
   color: var(--dark-teal);
-  line-height: 1.75;
-  font-weight: 700;
+  line-height: 1.5;
+  font-weight: 400;
   opacity: 0.9;
   margin: 0;
 }
 
 .desc-insp-link {
-  font-weight: 700;
+  font-weight: 600;
   color: var(--dark-teal);
   text-decoration: underline;
   transition: color 0.2s;
+}
+
+.bold {
+  font-weight: 600;
 }
 
 .desc-insp-link:hover {
@@ -131,17 +204,17 @@
 
 .sign-label {
   padding-top: 2rem;
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 800;
+  font-family: var(--font-nav);
+  font-size: 1.7rem;
+  font-weight: 600;
   margin: 0;
   color: var(--dark-teal);
 }
 
 .sign-name {
-  font-family: var(--font-body);
-  font-size: 1.25rem;
-  font-weight: 800;
+  font-family: var(--font-nav);
+  font-size: 1.45rem;
+  font-weight: 600;
   margin: 0;
   color: var(--dark-teal);
 }
@@ -173,52 +246,70 @@
 
 .events-layout {
   display: flex;
-  align-items: stretch;
-  gap: 2.5rem;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 3rem;
 }
 
 .events-image-side {
-  flex: 1;
-  min-width: 0;
-  border-radius: 2.5rem;
-  overflow: hidden;
+  flex: 0 0 42%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
 }
 
 .events-img {
   width: 100%;
-  height: 100%;
+  aspect-ratio: 13 / 10;
   object-fit: cover;
   display: block;
   border-radius: 2.5rem;
 }
 
+.events-image-deco {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background-light);
+  border-radius: 2rem;
+  padding: 1rem;
+}
+
+.events-image-deco svg {
+  width: 100%;
+  height: auto;
+  max-height: 100px;
+}
+
 .events-section {
+  flex: 0 1 450px;
   background-color: #fce7f3;  
   border-radius: 2.5rem;
-  padding: 3.5rem 4rem;
+  padding: 3rem 3.5rem;
   box-shadow: 0 20px 40px rgba(244, 114, 182, 0.12);
   position: relative;
   overflow: hidden;
 }
 
 .events-header {
-  margin-bottom: 2.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .events-title {
-  font-family: var(--font-display);
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
-  font-weight: 800;
+  font-family: var(--font-nav);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 500;
   color: var(--dark-teal);
   margin: 0 0 0.4rem 0;
   text-transform: uppercase;
 }
 
 .events-subtitle {
-  font-family: var(--font-body);
-  font-size: 1rem;
+  font-family: var(--font-nav);
+  font-size: 1.2rem;
   color: var(--dark-teal);
-  font-weight: 500;
+  font-weight: 400;
   margin: 0;
   opacity: 0.75;
 }
@@ -233,7 +324,7 @@
   display: flex;
   align-items: center;
   gap: 1.75rem;
-  padding: 1.5rem 0;
+  padding: 1.2rem 0;
 }
 
 
@@ -254,9 +345,9 @@
 
 .event-month,
 .event-day {
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 700;
+  font-family: var(--font-nav);
+  font-size: 1.05rem;
+  font-weight: 500;
   line-height: 1;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -270,9 +361,9 @@
 }
 
 .event-name {
-  font-family: var(--font-body);
-  font-size: 1.1rem;
-  font-weight: 700;
+  font-family: var(--font-nav);
+  font-size: 1.3rem;
+  font-weight: 500;
   color: var(--dark-teal);
   margin: 0;
 }
@@ -281,11 +372,11 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: var(--font-body);
-  font-size: 0.9rem;
+  font-family: var(--font-nav);
+  font-size: 1rem;
   color: var(--dark-teal);
-  opacity: 0.8;
-  font-weight: 500;
+  opacity: 0.7;
+  font-weight: 400;
 }
 
 .event-dot {
@@ -297,18 +388,8 @@
   text-decoration: none;
 }
 
-.event-zoom {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  cursor: pointer;
-  transition: opacity 0.2s;
-}
-.event-zoom:hover {
-  opacity: 1;
-}
-
 .events-cta {
-  margin-top: 2.5rem;
+  margin-top: 2rem;
   display: flex;
   justify-content: flex-start;
 }
@@ -319,9 +400,9 @@
   gap: 0.5rem;
   background-color: var(--accent-pink);
   color: white;
-  font-family: var(--font-body);
-  font-size: 0.9rem;
-  font-weight: 700;
+  font-family: var(--font-nav);
+  font-size: 1.05rem;
+  font-weight: 500;
   text-decoration: none;
   padding: 0.75rem 1.75rem;
   border-radius: 2rem;

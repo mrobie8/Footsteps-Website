@@ -1,0 +1,237 @@
+.fs-mentorship-title {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  background-color: var(--background-teal);
+  color: var(--dark-teal);
+  font-weight: 600;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  font-family: var(--font-nav);
+  height: 400px;
+}
+
+.mentorship-intro-bg {
+  background-color: var(--background-light);
+  padding: 50px 1.5rem 0;
+}
+
+.mentorship-intro-text {
+  max-width: 12000px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: var(--font-nav);
+  font-size: 1.4rem;
+  color: var(--dark-teal);
+  font-weight: 500;
+  opacity: 0.85;
+  line-height: 1.7;
+}
+
+.footprint-divider {
+  width: 100%;
+  background-color: var(--background-light);
+  display: flex;
+  justify-content: center;
+  padding: 3rem 0 4rem 0;
+}
+
+.footprint-trail {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+}
+
+/* Mentor / Mentee cards */
+
+.mentorship-cards-bg {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--background-light);
+  padding: 0 1.5rem 80px;
+}
+
+.mentorship-cards {
+  display: flex;
+  gap: 2.5rem;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+.mentorship-card {
+  flex: 1;
+  border-radius: 2.5rem;
+  padding: 3rem 2.75rem;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.mentor-card {
+  background-color: var(--green);
+  box-shadow: 0 25px 50px rgba(16, 185, 129, 0.2);
+}
+
+.mentee-card {
+  background-color: #fce7f3;
+  box-shadow: 0 20px 40px rgba(244, 114, 182, 0.15);
+}
+
+.mentorship-card-title {
+  font-family: var(--font-nav);
+  font-size: clamp(2rem, 3vw, 2.25rem);
+  font-weight: 500;
+  color: var(--dark-teal);
+  margin: 0 0 1rem 0;
+  text-transform: uppercase;
+}
+
+.mentorship-card-description {
+  font-family: var(--font-nav);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--dark-teal);
+  opacity: 0.9;
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+}
+
+.mentorship-card-list {
+  font-family: var(--font-nav);
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--dark-teal);
+  opacity: 0.85;
+  line-height: 1.4;
+  margin: 0 0 2rem 0;
+  padding-left: 1.25rem;
+  flex-grow: 1;
+}
+
+.mentorship-card-list li {
+  margin-bottom: 0.4rem;
+}
+
+.mentorship-btn {
+  align-self: flex-start;
+  font-family: var(--font-nav);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  padding: 0.7rem 1.7rem;
+  border-radius: 2rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.mentor-btn {
+  background-color: var(--dark-teal);
+  color: white;
+  box-shadow: 0 10px 15px rgba(14, 116, 144, 0.2);
+}
+
+.mentor-btn:hover {
+  background-color: var(--deep-teal);
+  transform: translateX(3px);
+}
+
+.mentee-btn {
+  background-color: var(--accent-pink);
+  color: white;
+  box-shadow: 0 8px 20px rgba(244, 114, 182, 0.3);
+}
+
+.mentee-btn:hover {
+  background-color: #ec4899;
+  transform: translateX(3px);
+}
+
+/* Resources */
+
+.resources-bg {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: white;
+  padding: 100px 0;
+}
+
+.resources-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.resources-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  color: var(--dark-teal);
+  text-transform: uppercase;
+  margin: 0 0 1rem 0;
+}
+
+.resources-columns {
+  display: flex;
+  gap: 3rem;
+}
+
+.resources-column {
+  flex: 1;
+}
+
+.resources-column-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--dark-teal);
+  margin: 0 0 1.5rem 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid #fce7f3;
+}
+
+.resource-item {
+  margin-bottom: 1.75rem;
+}
+
+.resource-item-title {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--dark-teal);
+  margin: 0 0 0.35rem 0;
+}
+
+.resource-item-title a {
+  color: var(--dark-teal);
+  text-decoration: underline;
+  text-decoration-color: rgba(16, 185, 129, 0.5);
+}
+
+.resource-item-title a:hover {
+  color: var(--green);
+}
+
+.resource-item-description {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--dark-teal);
+  opacity: 0.75;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .mentorship-cards {
+    flex-direction: column;
+  }
+
+  .resources-columns {
+    flex-direction: column;
+    gap: 3.5rem;
+  }
+}

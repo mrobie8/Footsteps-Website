@@ -1,0 +1,255 @@
+.fs-events-title {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  background-color: var(--background-teal);
+  color: var(--dark-teal);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  font-family: var(--font-nav);
+  font-weight: 600;
+  height: 400px;
+}
+
+/* Meeting cadence banner */
+
+.meeting-cadence-bg {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--dark-teal);
+  font-family: var(--font-nav);
+  padding: 2.5rem 1.5rem;
+  font-weight: 500;
+}
+
+.meeting-cadence {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.meeting-cadence-text {
+  text-align: center;
+}
+
+.meeting-cadence-label {
+  display: block;
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 0.5rem;
+}
+
+.meeting-cadence-detail {
+  font-size: 1.5rem;
+  color: white;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Sections */
+
+.events-section-bg {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--background-light);
+  padding: 80px 0;
+}
+
+.meetings-list-bg {
+  background-color: white;
+}
+
+.past-events-bg {
+  background-color: var(--background-light);
+}
+
+.events-section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.events-section-title {
+  font-family: var(--font-nav);
+  font-size: clamp(3rem, 4vw, 3rem);
+  font-weight: 600;
+  color: var(--dark-teal);
+  text-transform: uppercase;
+  margin: 0 0 1rem 0;
+}
+
+/* Next meeting spotlight */
+
+.next-meeting-wrap {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* .next-meeting-wrap .event-card {
+  border: none;
+} */
+
+/* Featured events grid */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+/* Event card (shared, bigger now) */
+
+.event-card {
+  background-color: white;
+  border-radius: 2rem;
+  padding: 2.5rem;
+  box-shadow: 0 15px 35px rgba(108, 137, 148, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  border: 2px solid transparent;
+}
+
+.event-card-date {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+  background-color: var(--accent-pink);
+  color: white;
+  border-radius: 999px;
+  padding: 0.6rem 1.25rem;
+  font-family: var(--font-nav);
+}
+
+.event-card-tbd .event-card-date {
+  background-color: #cbd5e1;
+}
+
+.event-card-month {
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.event-card-day {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.event-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.event-card-tag {
+  font-family: var(--font-nav);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--green);
+}
+
+.event-card-title {
+  font-family: var(--font-nav);
+  font-size: 1.7rem;
+  font-weight: 500;
+  color: var(--dark-teal);
+  margin: 0;
+}
+
+.event-card-description {
+  font-family: var(--font-nav);
+  font-size: 1.1rem;
+  color: var(--dark-teal);
+  opacity: 0.8;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.event-card-note {
+  font-family: var(--font-nav);
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--dark-teal);
+  font-weight: 400;
+  opacity: 0.55;
+  margin: 0;
+}
+
+.event-card-btn {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+  font-family: var(--font-nav);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  padding: 0.75rem 1.75rem;
+  border-radius: 2rem;
+  border: none;
+  cursor: pointer;
+  background-color: var(--dark-teal);
+  color: white;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.event-card-btn:hover:not(:disabled) {
+  background-color: var(--deep-teal);
+  transform: translateX(3px);
+}
+
+.event-card-btn-disabled {
+  background-color: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.event-card-btn-disabled:hover {
+  background-color: #d1d5db;
+  transform: none;
+}
+
+/* Past events placeholder */
+
+.past-events-placeholder {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 3rem 2rem;
+  border: 2px dashed rgba(21, 94, 117, 0.25);
+  border-radius: 2rem;
+  background-color: white;
+}
+
+.past-events-placeholder-text {
+  font-family: var(--font-nav);
+  font-size: 1.2rem;
+  color: var(--dark-teal);
+  opacity: 0.7;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 1024px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+}

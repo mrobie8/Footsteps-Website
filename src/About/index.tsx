@@ -1,42 +1,58 @@
-import { Link } from "react-router-dom"
 import FsNav from "../FsNavigation"
 import Footer from "../footer";
+// @ts-ignore
 import './style.css';
 
 const eboardMembers = [
   {
-    name: "Jennifer Lopez Velazquez",
+    name: "Monica Karori",
     role: "President",
-    major: "B.S. Behavioral Neuroscience",
-    funFact: "My favorite element in Neon",
-    image: "pics/jenny.png",
+    major: "Behavioral Neuroscience",
+    funFact: "I share a birthday with my brother but we’re 4 years apart ",
+    image: "pics/eboard pics/monica.jpg",
     isMentor: true,
   },
   {
-    name: "Sarah Jenkins",
-    role: "Vice President",
-    major: "B.S. Bioengineering '25",
-    funFact: "I once built a functioning robot out of Legos and a dream!",
-    image: "/pics/jenny.png",
-    isMentor: true,
-  },
-  {
-    name: "Elena Rodriguez",
+    name: "Jennifer Lopez Velazquez",
     role: "Treasurer",
-    major: "B.S. Mechanical Engineering '25",
-    funFact: "I can recite the first 50 digits of pi from memory.",
-    image: "/pics/jenny.png",
-    isMentor: false,
+    major: "Behavioral Neuroscience",
+    funFact: "I’ve been skydiving!",
+    image: "pics/eboard pics/jenny.jpg",
+    isMentor: true,
   },
   {
-    name: "Jordan Lee",
-    role: "Outreach Chair",
-    major: "B.S. Physics '27",
-    funFact: "My favorite element is Neon because of its glow!",
-    image: "/pics/jenny.png",
+    name: "Adjoua Kirton",
+    role: "Events Coordinator",
+    major: "Behavioral Neuroscience",
+    funFact: "I can juggle",
+    image: "/pics/eboard pics/adjoua.jpg",
     isMentor: true,
-  }
-]
+  },
+  {
+    name: "Anuragh Mangar ",
+    role: "Outreach Coordinator",
+    major: "Biology",
+    funFact: "I love to solo travel so if you have any recommendations lmk!",
+    image: "/pics/eboard pics/anu.jpeg",
+    isMentor: true,
+  },
+  {
+    name: "Emma Shao",
+    role: "Social Media Manager",
+    major: "Health Science",
+    funFact: "I have an obsession with the NYT and LinkedIn games",
+    image: "/pics/eboard pics/emma.jpeg",
+    isMentor: true,
+  },
+  {
+    name: "Maya Robie",
+    role: "Website Coordinator",
+    major: "Computer Science",
+    funFact: "JFK went to my high school",
+    image: "/pics/eboard pics/maya.jpg",
+    isMentor: true,
+  },
+];
 
 const star = (
   <svg width="89" height="89" viewBox="0 0 89 89" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -54,20 +70,37 @@ export default function About() {
 
   return (
     <div id="fs-about">
-      < FsNav />
+      <FsNav />
 
-      <div className="fs-about-title">About Us</div>
-
+      {/* <div className="fs-about-title">About Us</div> */}
       <div className="fs-mission">
         <div className="mission-card page-container">
-
           {/* add images here */}
+          <div className="mission-card-deco">
+            <svg
+              width="143"
+              height="144"
+              viewBox="0 0 185 186"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M129.776 45.4595L75.9395 70.0694C73.3358 71.2598 71.2478 73.3482 70.0576 75.9523L45.4518 129.798C42.6134 136.009 49.0101 142.411 55.224 139.572L109.06 114.962C111.664 113.771 113.752 111.683 114.942 109.079L139.548 55.2333C142.387 49.0184 135.99 42.6206 129.776 45.4595ZM100.922 100.939C96.2709 105.591 88.7291 105.591 84.078 100.939C79.4269 96.2871 79.4269 88.7441 84.078 84.0922C88.7291 79.4403 96.2709 79.4403 100.922 84.0922C105.573 88.7441 105.573 96.2871 100.922 100.939ZM92.5 0C41.4124 0 0 41.4194 0 92.5156C0 143.612 41.4124 185.031 92.5 185.031C143.588 185.031 185 143.612 185 92.5156C185 41.4194 143.588 0 92.5 0ZM92.5 167.125C51.3673 167.125 17.9032 133.655 17.9032 92.5156C17.9032 51.376 51.3673 17.9062 92.5 17.9062C133.633 17.9062 167.097 51.376 167.097 92.5156C167.097 133.655 133.633 167.125 92.5 167.125Z"
+                fill="black"
+              />
+            </svg>
+          </div>
 
           <div className="mission-content">
             <h2 className="our-mission">Our Mission</h2>
             <div className="mission-body">
               <p className="mission-description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                Through Footsteps, we hope to bring the resources and support
+                necessary to enrich the academic and personal pursuits of high
+                schoolers in the Greater Boston area. Through our one-on-one
+                mentorship, workshops, campus experiences, and career
+                exploration, Footsteps will aim to help students feel supported
+                and confident.
               </p>
             </div>
           </div>
@@ -79,9 +112,18 @@ export default function About() {
         <div className="page-container">
           <div className="eboard-header">
             <h2 className="eboard-title">Meet the E-Board</h2>
-            <svg className="eboard-squiggle" viewBox="0 0 200 12" xmlns="http://www.w3.org/2000/svg">
-              <path d="M0,6 C20,0 40,12 60,6 C80,0 100,12 120,6 C140,0 160,12 180,6 C190,3 195,4.5 200,6"
-                fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
+            <svg
+              className="eboard-squiggle"
+              viewBox="0 0 200 12"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M0,6 C20,0 40,12 60,6 C80,0 100,12 120,6 C140,0 160,12 180,6 C190,3 195,4.5 200,6"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="3"
+                strokeLinecap="round"
+              />
             </svg>
           </div>
 
@@ -91,7 +133,9 @@ export default function About() {
               {eboardMembers.map((member, i) => (
                 <div key={i} className="eboard-card">
                   {member.isMentor && (
-                    <div className="mentor-badge" title="Also a mentor">{star}</div>
+                    <div className="mentor-badge" title="Also a mentor">
+                      {star}
+                    </div>
                   )}
                   <div className="eboard-photo-wrap">
                     <img
@@ -118,9 +162,53 @@ export default function About() {
         </div>
       </div>
 
-      < Footer />
+      {/* School Partnerships */}
+      <div className="partners-bg">
+        <div className="page-container">
+          <div className="partners-header">
+            <h2 className="partners-title">Our School Partners</h2>
+            <svg
+              className="eboard-squiggle"
+              viewBox="0 0 200 12"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M0,6 C20,0 40,12 60,6 C80,0 100,12 120,6 C140,0 160,12 180,6 C190,3 195,4.5 200,6"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="3"
+                strokeLinecap="round"
+              />
+            </svg>
+          </div>
 
+          <div className="partners-grid">
+            <div className="partner-card">
+              <img
+                src="/pics/boston-latin.png"
+                alt="Boston Latin Academy"
+                className="partner-logo"
+              />
+            </div>
+            <div className="partner-card">
+              <img
+                src="/pics/fenway.jpg"
+                alt="Fenway High School"
+                className="partner-logo"
+              />
+            </div>
+            <div className="partner-card">
+              <img
+                src="/pics/John.png"
+                alt="John D. O'Bryant School"
+                className="partner-logo"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <Footer />
     </div>
-
-  )
+  );
 }
