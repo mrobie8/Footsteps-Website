@@ -4,7 +4,6 @@ import Mentorship from "./Mentorship";
 //import FsNav from "./FsNavigation";
 import Home from "./Home";
 import React, { useEffect } from "react";
-import ReactDOM from 'react-dom/client';
 import { HashRouter, Route, Routes, Navigate, useLocation } from "react-router-dom";
 function App() {
   return (
