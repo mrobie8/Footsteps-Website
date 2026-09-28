@@ -18,42 +18,42 @@ const menteeExpectations = [
   "Be open about your goals so your mentor can actually help you reach them",
 ];
 
-const mentorResources = [
-  {
-    title: "CORI Background Check",
-    description:
-      "All mentors must complete a CORI form in person with a valid government-issued photo ID before working with mentees. This is required by Massachusetts law for anyone volunteering with minors.",
-  },
-  {
-    title: "Slack & Zoom",
-    description:
-      "Mentors and mentees stay connected through Slack for day-to-day communication and Zoom for official monthly check-ins.",
-  },
-  {
-    title: "Mentor Trainings",
-    description:
-      "Keep an eye on the events page and Slack for upcoming training sessions and mentorship workshops.",
-  },
-];
+// const mentorResources = [
+//   {
+//     title: "CORI Background Check",
+//     description:
+//       "All mentors must complete a CORI form in person with a valid government-issued photo ID before working with mentees. This is required by Massachusetts law for anyone volunteering with minors.",
+//   },
+//   {
+//     title: "Slack & Zoom",
+//     description:
+//       "Mentors and mentees stay connected through Slack for day-to-day communication and Zoom for official monthly check-ins.",
+//   },
+//   {
+//     title: "Mentor Trainings",
+//     description:
+//       "Keep an eye on the events page and Slack for upcoming training sessions and mentorship workshops.",
+//   },
+// ];
 
-const menteeResources = [
-  {
-    title: "Inspire Curiosity",
-    description:
-      "Our parent organization offers free online classes and tutoring to help you explore STEM interests outside of Footsteps.",
-    link: "https://www.inspirecuriosity.org/",
-  },
-  {
-    title: "Company & Campus Visits",
-    description:
-      "Mentees get access to organized visits with partner companies like Microsoft and Google, plus campus experiences at Northeastern.",
-  },
-  {
-    title: "1:1 Mentorship",
-    description:
-      "You'll be paired with a Northeastern undergrad mentor for academic guidance, college and career conversations, and a friendly face in STEM.",
-  },
-];
+// const menteeResources = [
+//   {
+//     title: "Inspire Curiosity",
+//     description:
+//       "Our parent organization offers free online classes and tutoring to help you explore STEM interests outside of Footsteps.",
+//     link: "https://www.inspirecuriosity.org/",
+//   },
+//   {
+//     title: "Company & Campus Visits",
+//     description:
+//       "Mentees get access to organized visits with partner companies like Microsoft and Google, plus campus experiences at Northeastern.",
+//   },
+//   {
+//     title: "1:1 Mentorship",
+//     description:
+//       "You'll be paired with a Northeastern undergrad mentor for academic guidance, college and career conversations, and a friendly face in STEM.",
+//   },
+// ];
 
 export default function Mentorship() {
   return (
