@@ -82,7 +82,7 @@
   width: 100%;
   box-sizing: border-box;
   background-color: var(--background-light);
-  padding: 80px 0 40px 0;
+  padding: 80px 0 80px 0;
 }
 
 .eboard-header {
@@ -258,8 +258,8 @@
 .partners-bg {
   width: 100%;
   box-sizing: border-box;
-  background-color: var(--background-light);
-  padding: 40px 0 90px 0;
+  background-color: var(--background-teal);
+  padding: 80px 0 90px 0;
 }
 
 .partners-header {
@@ -296,10 +296,10 @@
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.partner-card:hover {
+/* .partner-card:hover {
   border-color: var(--accent-pink);
   box-shadow: 0 15px 30px rgba(244, 114, 182, 0.15);
-}
+} */
 
 .partner-logo {
   max-width: 100%;

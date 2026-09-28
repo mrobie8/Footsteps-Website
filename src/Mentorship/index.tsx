@@ -61,30 +61,6 @@ export default function Mentorship() {
       <FsNav />
 
       <div className="fs-mentorship-title">Be Part of the Journey!</div>
-
-      {/* Intro */}
-      {/* <div className="fs-mission">
-        <div className="mission-card page-container">
-          <div className="mission-content">
-            <h2 className="our-mission">What Mentorship Looks Like</h2>
-            <div className="mission-body">
-              <p className="mission-description">
-                Footsteps pairs high school students with Northeastern
-                undergraduate mentors for one-on-one guidance, academic support,
-                and honest conversations about what a career in STEM can
-                actually look like, from choosing a major and getting through
-                college coursework, to figuring out internships, research, and
-                the paths that come after graduation. Mentors and mentees stay
-                connected in whatever way works best for them, whether that's
-                in-person meetups, Slack, Zoom, or a mix of it all, with
-                official check-ins at least once a month, alongside group events
-                like STEM Exploration Days and company visits with Microsoft and
-                Google.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div> */}
       <div className="mentorship-intro-bg">
         <div className="page-container">
           <p className="mentorship-intro-text">
@@ -271,7 +247,7 @@ export default function Mentorship() {
       </div>
 
       {/* Resources */}
-      <div className="resources-bg">
+      {/* <div className="resources-bg">
         <div className="page-container">
           <div className="resources-header">
             <h2 className="resources-title">Resources</h2>
@@ -324,7 +300,7 @@ export default function Mentorship() {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
 
       <Footer />
     </div>
