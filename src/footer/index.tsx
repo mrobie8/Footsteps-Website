@@ -77,7 +77,7 @@ export default function Footer() {
               </a>
               <a
                 className="footer-link"
-                href="https://forms.gle/SwPS788Pz2qreKWD7"
+                href="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fus16.mailchimp.com%2Fmctx%2Fclicks%3Furl%3Dhttps%253A%252F%252Fjoin.slack.com%252Ft%252Ffootsteps-global%252Fshared_invite%252Fzt-49lmgfo7b-tkoxD8SzBmXUXUb308T8zg%26xid%3Dbcab0880ac%26uid%3D251052815%26iid%3D7714440925%26pool%3Dcts%26v%3D2%26c%3D1790644379%26h%3D153678a168f61f9e80d5660c677eff3ad89fc03fdbe4e47ce7d04034b016a5dc&data=05%7C02%7Crobie.ma%40northeastern.edu%7C48400f7ee9574b7ee13908df1dc6cff0%7Ca8eec281aaa34daeac9b9a398b9215e7%7C0%7C0%7C639262411880842437%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=NUlY6Y5dx29LaH42SkHH6Ie3vPYYfBfxxhpHdS3NKZo%3D&reserved=0"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -100,7 +100,7 @@ export default function Footer() {
           <div className="footer-mailing">
             <h3>Join Our Mailing List!</h3>
             <p>Sign up to get updates on events, applications, and more</p>
-        
+
             <form
               className="footer-form"
               action="https://northeastern.us16.list-manage.com/subscribe/post?u=92701394693017196f9f7bf1e&id=7b92728be2&f_id=007cc2e1f0"

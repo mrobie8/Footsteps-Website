@@ -213,7 +213,7 @@ export default function Mentorship() {
               ))}
             </ul>
             <a
-              href="https://docs.google.com/forms/d/e/1FAIpQLSfX0RNIzzdl_DMSzl3cwqP0yHGgJeOY9Yc5b1vG9hkvV_ENmA/viewform?usp=header"
+              href="https://docs.google.com/forms/d/1YLKs4AHTJaJWUcFmNbgMNlv2ZF6zyDkN_BlX9vTLmaA/edit"
               target="_blank"
               rel="noopener noreferrer"
               className="mentorship-btn mentor-btn"
@@ -235,7 +235,7 @@ export default function Mentorship() {
               ))}
             </ul>
             <a
-              href="https://docs.google.com/forms/d/e/1FAIpQLSeurLJ7pkn7esfUK98aCJ3O01eK_HKQ6VNYo3JbopPr2LYKag/viewform?usp=header"
+              href="https://docs.google.com/forms/d/1DE8w9K_3XqNMhvzsN2nkNkRMxMKWnx72hSilWTOUvOA/edit"
               target="_blank"
               rel="noopener noreferrer"
               className="mentorship-btn mentee-btn"
